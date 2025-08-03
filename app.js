@@ -1,8 +1,4 @@
-// INTEGRANTES DEL EQUIPO
-// Sebastian Badillo Romo
-// Jose de Jesus Bernal Munoz
-// Lazaro Roberto Luevano Serna
-// Carlos Isaac Reyes Martinez
+// PROYECTO FINAL - Carlos Isaac Reyes Martinez
 
 import mongoose from "mongoose";
 import dotenv from "dotenv";
@@ -24,7 +20,36 @@ app.listen(4000, () => {
   console.log("Servidor escuchando en el puerto 4000");
 
   // Escribimos el texto para analizarlo y se guarda en la base de datos
-  const texto = "PELICULAS - 1. La mejor película de los cuatro fantásticos ( y eso que las de 2005 me gustan) y una muy buena introducción al ucm. Espectacular visualmente y llena de corazón y exaltación de la familia. 2. Un asco de película sin sentido no tiene nada que ver spoiler:lo unico que entendí es que le iban a robar al bebé o algo asi. TIENDA - 1. La mochila es un producto de buena calidad y resistencia, con materiales duraderos y un diseño atractivo. Ofrece múltiples compartimientos que facilitan la organización de útiles escolares y otros objetos, además de ser impermeable. Su relación calidadprecio es destacable, siendo una opción recomendable para quienes buscan funcionalidad y espacio a un costo accesible. 2. La compré para mí hija ya que la ocupa para un viaje, le cabe bien la ropa que necesitará para 3 semanas(obviamente se va a estar repitiendo cambios y lavando la)y todavía le sobra un poco de espacio por lo que esperamos que sea de buena calidad los materiales para aguantar el dia a dia. FACEBOOK - Después de tanta espera, se ha confirmado que en agosto por fin tendremos novedades sobre la temporada 3 del anime. La revelación llegará en la edición #38 de la revista Weekly Shonen Jump. 2. Quise aplicar un poco de composición mas compleja y perspectiva en este dibujo, espero les guste tanto como a mi" 
+  const texto = `1. Me encantó la película, los efectos especiales fueron impresionantes.
+2. El servicio en la tienda fue muy lento y desorganizado.
+3. Este libro cambió mi perspectiva completamente, súper recomendado.
+4. El producto llegó en buen estado, pero el empaque estaba roto.
+5. Muy buena atención al cliente, resolvieron mi problema en minutos.
+6. No me gustó el sabor, esperaba algo más natural.
+7. Increíble la experiencia en el concierto, la banda sonó genial.
+8. Compré esta mochila para mi hijo y está muy feliz con ella.
+9. La aplicación tiene muchos errores, deberían actualizarla.
+10. El restaurante tiene buena comida pero el ambiente es muy ruidoso.
+11. Vi la serie completa en un fin de semana, es adictiva.
+12. La cámara toma fotos muy nítidas incluso con poca luz.
+13. Excelente atención médica, los doctores son muy profesionales.
+14. No vale lo que cuesta, hay mejores opciones más baratas.
+15. Me fascinó el videojuego, historia profunda y gráficos brutales.
+16. Me llegó el paquete en menos de 24 horas, impresionante.
+17. La tela de la ropa es muy suave y cómoda.
+18. Es un curso muy completo, aprendí mucho en poco tiempo.
+19. Fui al parque y todo estaba limpio y bien cuidado.
+20. No recomendaría este hotel, el colchón era muy incómodo.
+21. La película tiene un mensaje muy bonito sobre la amistad.
+22. El teclado es ergonómico y muy cómodo para escribir todo el día.
+23. El clima estuvo perfecto para la caminata en la montaña.
+24. Me gusta el diseño del celular, pero se calienta mucho.
+25. La batería dura casi todo el día con uso moderado.
+26. El profesor explica muy bien, hace las clases entretenidas.
+27. El sabor del café es intenso y tiene buena textura.
+28. No entiendo por qué tanta fama, es una serie aburrida.
+29. El evento fue muy organizado y con buena seguridad.
+30. La interfaz del software es intuitiva y fácil de usar.`;
 
   test(texto);
 });
